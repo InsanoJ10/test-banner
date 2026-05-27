@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    width: 100%;
+    background-color: rgb(255, 61, 61);
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    padding: 15px 40px;
+}
+.d1{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.d2{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.s1{
+    background-image: url(./public/escritorio.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: auto;
+    height: 100px;
+}
